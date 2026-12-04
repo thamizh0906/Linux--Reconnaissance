@@ -1,0 +1,10 @@
+Module 02 – Linux, Security Tools & Reconnaissance
+
+1. Practiced basic Linux commands.
+2. Installed and tested Nmap.
+3. Scanned localhost using Nmap.
+4. Installed Wireshark.
+5. Captured network packets using Wireshark.
+
+Learning Outcome:
+Learned Linux fundamentals and basic network reconnaissance tools.
