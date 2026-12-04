@@ -1,0 +1,6 @@
+Wireshark Notes
+
+Tool: Wireshark
+Interface: eth0
+Activity: Captured network packets.
+Purpose: To observe and analyze network traffic.
