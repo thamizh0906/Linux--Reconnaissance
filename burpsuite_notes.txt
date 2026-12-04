@@ -1,0 +1,5 @@
+Burp Suite Notes
+
+Tool: Burp Suite Community Edition
+Activity: Explored the Burp Suite interface.
+Purpose: To understand web application security testing.
