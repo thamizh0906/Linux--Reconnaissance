@@ -1,0 +1,6 @@
+Nmap Scan Report
+
+Target: 127.0.0.1
+Tool: Nmap
+Purpose: Localhost scanning
+Result: Nmap scan completed successfully.
